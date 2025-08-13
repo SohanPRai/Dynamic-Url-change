@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sohanprai</title>
+
+<style>
+    h1
+    {text-align: center;
+    color: rgba(46, 67, 95, 0.8);
+
+}
+body{
+    background-color: rgba(156, 155, 155, 0.652)
+}
+    img{
+                margin:10px;
+        border :2px solid beige;
+        border-radius: 5px;
+    }
+    
+    
+</style></head>
+<body>
+<h1>Dynamic Image Display</h1>
+<div id="ic"></div>
+
+<script>
+  for (let i = 5; i <= 14; i++) {
+    let img = document.createElement("img");
+    img.src =`https://via.assets.so/movie.png?id=${i}&q=95&w=360&h=360&fit=fill`;
+    img.alt = `Movie ${i}`;
+    
+    document.getElementById("ic").appendChild(img);
+  }
+</script>
+
+</body>
+</html>
